@@ -1,0 +1,11 @@
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_ll.c
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_ll.h
+learning_watch\lv_ll.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_ll.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_ll.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_mem.h
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_internal.h
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+learning_watch\lv_ll.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_ll.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\lv_ll.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_types.h

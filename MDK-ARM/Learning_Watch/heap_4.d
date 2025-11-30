@@ -1,0 +1,14 @@
+learning_watch\heap_4.o: ..\Middleware\FreeRTOS\Portable\MemMang\heap_4.c
+learning_watch\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+learning_watch\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/FreeRTOS.h
+learning_watch\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\heap_4.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/config/FreeRTOSConfig.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/projdefs.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/portable.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/deprecated_definitions.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/Portable/RVDS/ARM_CM4F/portmacro.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/mpu_wrappers.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/task.h
+learning_watch\heap_4.o: ../Middleware/FreeRTOS/include/list.h

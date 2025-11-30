@@ -1,0 +1,13 @@
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_lru.c
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_lru.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_internal.h
+learning_watch\lv_lru.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+learning_watch\lv_lru.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_types.h
+learning_watch\lv_lru.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_math.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_mem.h
+learning_watch\lv_lru.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_assert.h
+learning_watch\lv_lru.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_log.h

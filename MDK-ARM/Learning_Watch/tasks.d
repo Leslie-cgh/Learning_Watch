@@ -1,0 +1,16 @@
+learning_watch\tasks.o: ..\Middleware\FreeRTOS\Source\tasks.c
+learning_watch\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+learning_watch\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/FreeRTOS.h
+learning_watch\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\tasks.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/config/FreeRTOSConfig.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/projdefs.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/portable.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/deprecated_definitions.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/Portable/RVDS/ARM_CM4F/portmacro.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/mpu_wrappers.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/task.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/list.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/timers.h
+learning_watch\tasks.o: ../Middleware/FreeRTOS/include/stack_macros.h

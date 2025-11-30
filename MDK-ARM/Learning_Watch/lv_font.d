@@ -1,0 +1,16 @@
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\lv_font.c
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\lv_font.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../lv_conf_internal.h
+learning_watch\lv_font.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../lv_conf_kconfig.h
+learning_watch\lv_font.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_font.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_font.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\lv_symbol_def.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_area.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_utils.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_log.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_types.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_assert.h
+learning_watch\lv_font.o: ..\Middleware\LVGL\GUI\lvgl\src\font\../misc/lv_mem.h
+learning_watch\lv_font.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h

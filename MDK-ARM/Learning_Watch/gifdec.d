@@ -1,0 +1,16 @@
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\gifdec.c
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\gifdec.h
+learning_watch\gifdec.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_fs.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_internal.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_kconfig.h
+learning_watch\gifdec.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\gifdec.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_log.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_types.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_mem.h
+learning_watch\gifdec.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\gifdec.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_color.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_assert.h
+learning_watch\gifdec.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_math.h

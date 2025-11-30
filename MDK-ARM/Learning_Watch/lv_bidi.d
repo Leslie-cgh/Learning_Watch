@@ -1,0 +1,17 @@
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_bidi.c
+learning_watch\lv_bidi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_bidi.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_internal.h
+learning_watch\lv_bidi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+learning_watch\lv_bidi.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_bidi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_txt.h
+learning_watch\lv_bidi.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_area.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../font/lv_font.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../font/lv_symbol_def.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_printf.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_types.h
+learning_watch\lv_bidi.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../misc/lv_mem.h
+learning_watch\lv_bidi.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,13 @@
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_tlsf.c
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_internal.h
+learning_watch\lv_tlsf.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+learning_watch\lv_tlsf.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_tlsf.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_tlsf.h
+learning_watch\lv_tlsf.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_mem.h
+learning_watch\lv_tlsf.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_types.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_log.h
+learning_watch\lv_tlsf.o: ..\Middleware\LVGL\GUI\lvgl\src\misc\lv_assert.h

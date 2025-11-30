@@ -1,0 +1,15 @@
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.c
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.h
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\qrcodegen.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/lv_assert.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/../lv_conf_internal.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/../lv_conf_kconfig.h
+learning_watch\qrcodegen.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/lv_log.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/lv_types.h
+learning_watch\qrcodegen.o: ..\Middleware\LVGL\GUI\lvgl\src\extra\libs\qrcode\../../../misc/lv_mem.h

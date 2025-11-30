@@ -1,0 +1,15 @@
+learning_watch\lv_hal_tick.o: ..\Middleware\LVGL\GUI\lvgl\src\hal\lv_hal_tick.c
+learning_watch\lv_hal_tick.o: ..\Middleware\LVGL\GUI\lvgl\src\hal\lv_hal_tick.h
+learning_watch\lv_hal_tick.o: ..\Middleware\LVGL\GUI\lvgl\src\hal\../lv_conf_internal.h
+learning_watch\lv_hal_tick.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+learning_watch\lv_hal_tick.o: ..\Middleware\LVGL\GUI\lvgl\src\hal\../lv_conf_kconfig.h
+learning_watch\lv_hal_tick.o: ../Middleware/LVGL/GUI/lvgl/src/draw/../../lv_conf.h
+learning_watch\lv_hal_tick.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+learning_watch\lv_hal_tick.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/include/FreeRTOS.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/config/FreeRTOSConfig.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/include/projdefs.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/include/portable.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/include/deprecated_definitions.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/Portable/RVDS/ARM_CM4F/portmacro.h
+learning_watch\lv_hal_tick.o: ../Middleware/FreeRTOS/include/mpu_wrappers.h
